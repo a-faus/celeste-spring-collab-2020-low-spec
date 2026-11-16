@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101326">
+  <meta name="description" content="A low-resolution browser launcher for Celeste and the five Spring Collab 2020 difficulty lobbies.">
+  <title>Celeste + Spring Collab 2020 · Low Spec</title>
+  <link rel="icon" href="./app.webp">
+  <link rel="stylesheet" href="./public.css">
+  <style>
+    .card { width: min(100%, 900px); }
+    .launches { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; margin:26px 0; }
+    .launch { display:block; min-height:104px; padding:16px 18px; border-radius:14px; background:#ffc06f; color:#1d1322; font-weight:750; text-decoration:none; transition:transform .12s ease, background .12s ease; }
+    .launch:hover,.launch:focus-visible { background:#ffd39a; transform:translateY(-2px); }
+    .launch span { display:block; margin-top:6px; font-size:.82rem; line-height:1.4; font-weight:500; opacity:.85; }
+    @media (prefers-reduced-motion:reduce) { .launch { transition:none; } }
+  </style>
+</head>
+<body class="spring-collab-theme">
+  <main class="card">
+    <img src="./app.webp" width="56" height="56" alt="">
+    <p class="eyebrow">A-FAUS · CELESTE · SPRING COLLAB 2020</p>
+    <h1>Choose your Spring Collab lobby.</h1>
+    <p>Each button loads Celeste with one difficulty lobby, all maps in that tier, and its gym. The shared game engine and art install once; only the selected tier mod is exposed to the game.</p>
+    <nav class="launches" aria-label="Spring Collab lobbies">
+      <a class="launch" href="./game.html?mode=spring-collab&amp;lobby=beginner&amp;scale=3&amp;mods=1&amp;prepatched=1&amp;autoplay=1">Play Celeste + Beginner Lobby<span>Beginner maps and the Beginner Gym · 540p</span></a>
+      <a class="launch" href="./game.html?mode=spring-collab&amp;lobby=intermediate&amp;scale=3&amp;mods=1&amp;prepatched=1&amp;autoplay=1">Play Celeste + Intermediate Lobby<span>Intermediate maps and the Intermediate Gym · 540p</span></a>
+      <a class="launch" href="./game.html?mode=spring-collab&amp;lobby=advanced&amp;scale=3&amp;mods=1&amp;prepatched=1&amp;autoplay=1">Play Celeste + Advanced Lobby<span>Advanced maps and the Advanced Gym · 540p</span></a>
+      <a class="launch" href="./game.html?mode=spring-collab&amp;lobby=expert&amp;scale=3&amp;mods=1&amp;prepatched=1&amp;autoplay=1">Play Celeste + Expert Lobby<span>Expert maps and the Expert Gym · 540p</span></a>
+      <a class="launch" href="./game.html?mode=spring-collab&amp;lobby=grandmaster&amp;scale=3&amp;mods=1&amp;prepatched=1&amp;autoplay=1">Play Celeste + Grandmaster Lobby<span>Grandmaster maps and the Grandmaster Gym · 540p</span></a>
+    </nav>
+    <section class="note">
+      <h2>Progress and performance</h2>
+      <p>Progress uses the same browser-local save folder as your other Celeste launchers on this device. Saves are not uploaded, and they do not sync between devices. This copy keeps its 540p video setting separate from the other sites; game art and level assets are unchanged.</p>
+      <p>The first install needs around 2 GB of browser storage. It reuses the existing Celeste and Spring Collab package URLs. Use a current desktop Chrome or Edge browser with site data enabled.</p>
+    </section>
+    <p class="small">Unofficial community browser edition. Not affiliated with or endorsed by the Celeste creators or the Spring Collab team. No Randomizer gameplay is included.</p>
+    <a class="small" href="./credits.html">Credits and notices</a>
+  </main>
+</body>
+</html>

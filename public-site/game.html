@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101326">
+  <title>Celeste: Spring Collab Low Spec</title>
+  <link rel="icon" href="./app.webp">
+  <link rel="stylesheet" href="./assets/index-C4OZP-O4.css">
+  <link rel="stylesheet" href="./public.css">
+  <script>window.coi={quiet:true,coepCredentialless:()=>false};</script>
+  <script src="./coi-serviceworker.js"></script>
+</head>
+<body class="spring-collab-theme">
+  <div id="app"></div>
+  <div id="startup">
+    <main class="card">
+      <p class="eyebrow">SPRING COLLAB 2020 · LOW SPEC</p>
+      <h1 id="title">Preparing your lobby</h1>
+      <p id="status" role="status" aria-live="polite">Checking browser support…</p>
+      <progress id="progress" max="100" value="0"></progress>
+      <p class="small">The first launch on a new browser can take several minutes and needs around 2 GB of browser storage. The game uses a 540p render scale for weaker devices; its original game art is unchanged. Each button loads one Spring Collab difficulty lobby and its matching gym. The game save is shared with your other Celeste sites in this browser, while low-spec video settings stay separate.</p>
+      <p class="small">Keep this tab open during startup. The counter may pause while mods initialize. If Everest asks whether to play mods, click the game and press C. At the Celeste intro, press Enter or Space to continue.</p>
+      <button id="retry" class="button">Try again</button>
+      <a href="./index.html">Back to lobby selection</a>
+    </main>
+  </div>
+  <script type="module" src="./public-boot.mjs?spring-collab-lobbies-low-spec-v1"></script>
+</body>
+</html>

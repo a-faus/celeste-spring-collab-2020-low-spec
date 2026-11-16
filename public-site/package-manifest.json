@@ -1,0 +1,232 @@
+{
+  "base": {
+    "id": "base-v1",
+    "chunks": [
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-browser/main/public-site/data/base-000.bin",
+        "size": 41943040,
+        "sha256": "bca8df757c5576474dfbde55a29cbea54a389200c9e185be72787a6fc094945f"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-browser/main/public-site/data/base-001.bin",
+        "size": 41943040,
+        "sha256": "060132f3d1dfa24b3dc084dcfa2bb8e2909cfc7471f0e300dd16c8741e0167af"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-browser/main/public-site/data/base-002.bin",
+        "size": 41943040,
+        "sha256": "1c525e597ca6ef9dd2f53a4e251a2f04b81be047d8d5694cfbd6282d46965fd4"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-browser/main/public-site/data/base-003.bin",
+        "size": 41943040,
+        "sha256": "678ce261f6f418eec2be63a12e9318da2da32955a63ba12a73988022b800f6aa"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-browser/main/public-site/data/base-004.bin",
+        "size": 41943040,
+        "sha256": "a70bd164568abca62f03be2c14bcb2fe841941201fb53b34cce7f05f954049e8"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-browser/main/public-site/data/base-005.bin",
+        "size": 41943040,
+        "sha256": "d5f03c9fa107937643682125b3e684f57abca0a889e35de567f38cd828072bca"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-browser/main/public-site/data/base-006.bin",
+        "size": 41943040,
+        "sha256": "0964777761ca9da1a4f8af5f36bcec657d9c9975da4efe33ec591837e08b24dd"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-browser/main/public-site/data/base-007.bin",
+        "size": 41943040,
+        "sha256": "44c118bcc55f09859d1ac7b9d894330767efc2fdb6c497f7ba65f46a0b52f670"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-browser/main/public-site/data/base-008.bin",
+        "size": 41943040,
+        "sha256": "6fb1936dcebced140e2a88de154cec40a44793c6226e576eea3fd32f22d64af5"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-browser/main/public-site/data/base-009.bin",
+        "size": 41943040,
+        "sha256": "b27d986d17bf3b1fd287fd94b137ab60435619fbbab221d3466eaf649f8259f5"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-browser/main/public-site/data/base-010.bin",
+        "size": 41943040,
+        "sha256": "e63ca1190d0cf182c435e1f8332ee392c465a660d0637f28cac936c45083a2b2"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-browser/main/public-site/data/base-011.bin",
+        "size": 41943040,
+        "sha256": "95c5099c20a6620336b9264766c3f624ff3a1620c83375f558036a8ddb2b94ef"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-browser/main/public-site/data/base-012.bin",
+        "size": 41943040,
+        "sha256": "a6c9c536f397dc447c05ba448b91538cef16a7a85b02ec8cb6d186ed1e749107"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-browser/main/public-site/data/base-013.bin",
+        "size": 41943040,
+        "sha256": "123699de2abac73f0f1d7113c34b7c0f1a6401b63dc619542c216e74d6d62c3c"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-browser/main/public-site/data/base-014.bin",
+        "size": 41943040,
+        "sha256": "2a42444504afc08c5f6191435cd18e6372c86537e094b87ea3f44b2fe7e6aad3"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-browser/main/public-site/data/base-015.bin",
+        "size": 41943040,
+        "sha256": "7801fd3ded60eb0c4edc7b852ed0dd509db2c4231c384113ff1ea623ceb41e4b"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-browser/main/public-site/data/base-016.bin",
+        "size": 41943040,
+        "sha256": "12b965b13edb5b422815d88f6663e15adc49ec680a08858d7e66c36c2fc89cdf"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-browser/main/public-site/data/base-017.bin",
+        "size": 41943040,
+        "sha256": "08363b68280fddfe25c2c6dd5f5b050b342de0c5a39956615618007c2db970bd"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-browser/main/public-site/data/base-018.bin",
+        "size": 41943040,
+        "sha256": "03bbdf759ea503c068a8fbd9da0d9af25e87b4e7015fa068b4a896697f99bfb7"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-browser/main/public-site/data/base-019.bin",
+        "size": 41943040,
+        "sha256": "d11f5582eb4486362c8597f90eed8b7b5d4f67f485038d57f4626f54f932fe3e"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-browser/main/public-site/data/base-020.bin",
+        "size": 29422475,
+        "sha256": "7dc2e8a1fab297fe0454fcee6281380def355fc3517fdeec053ae7043fd05b88"
+      }
+    ],
+    "bytes": 868283275,
+    "files": 1215
+  },
+  "springCollab": {
+    "id": "spring-collab-v1.7.10-everest-4607-collabutils2-1.6.14-v16-detour-context-compat",
+    "chunks": [
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-spring-collab-2020/main/game-assets/spring-collab-000.bin",
+        "size": 41943040,
+        "sha256": "bee5a8a2325ecc99b8436fb302477f9e8df4f8bb2be830e5190411eb251f69b6"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-spring-collab-2020/main/game-assets/spring-collab-001.bin",
+        "size": 41943040,
+        "sha256": "3cc31abba371af9bffa5c976aa3346613392759ca33e5d29c68b1a491a5abfda"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-spring-collab-2020/main/game-assets/spring-collab-002.bin",
+        "size": 41943040,
+        "sha256": "717a7dc3b94d8d5ad9c131935272728d8f4d849ebe3d1f689d1431798c2664ee"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-spring-collab-2020/main/game-assets/spring-collab-003.bin",
+        "size": 41943040,
+        "sha256": "d38d2d6da9670b5478f45994f5a1ef373b5c7221a4aa526233f898177817c85d"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-spring-collab-2020/main/game-assets/spring-collab-004.bin",
+        "size": 41943040,
+        "sha256": "d5074ada96cb120e8a5e876c6e29a85a29d5349d1d1ba6bb7ddf579764657850"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-spring-collab-2020/main/game-assets/spring-collab-005.bin",
+        "size": 41943040,
+        "sha256": "86f12a6dfba49ee9a58b83e01b3bfd147d5917cde366b06090c39873a58f8ce9"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-spring-collab-2020/main/game-assets/spring-collab-006.bin",
+        "size": 41943040,
+        "sha256": "97f1b03ad0641eac355e78628ba4cc7319254295cf67f208ab599563c1658cc2"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-spring-collab-2020/main/game-assets/spring-collab-007.bin",
+        "size": 41943040,
+        "sha256": "386dc04633b49cd0eca5e66b76e08799b3efc327855e4083c8cada2bf45c8a36"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-spring-collab-2020/main/game-assets/spring-collab-008.bin",
+        "size": 41943040,
+        "sha256": "bacc9b303ae3051722a6ff6aeb46eb69bde9ce55db8cf9e1f5a7ef35eb115b94"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-spring-collab-2020/main/game-assets/spring-collab-009.bin",
+        "size": 41943040,
+        "sha256": "1d4f5e81e7968797777b6e82b37d9451cf36863f7076620e960cc6cb30ffcdcf"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-spring-collab-2020/main/game-assets/spring-collab-010.bin",
+        "size": 41943040,
+        "sha256": "14ca9e1c00b52b91ffac0535cbd956b730138a95c73aa05ecf1da7dfe4b74b0e"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-spring-collab-2020/main/game-assets/spring-collab-011.bin",
+        "size": 41943040,
+        "sha256": "285b2717f2b6e4fbf0b6392ebb7f7896de78418824b81aac08e3ac0743bf272c"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-spring-collab-2020/main/game-assets/spring-collab-012.bin",
+        "size": 41943040,
+        "sha256": "7e7a69b67859f02361d8daefd96d12410c7d27e58b7f18fce708bd027a879e95"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-spring-collab-2020/main/game-assets/spring-collab-013.bin",
+        "size": 41943040,
+        "sha256": "a102e76cf0014845e1d5477cea6409a63831b727aae889aba31fb6022694dbbe"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-spring-collab-2020/main/game-assets/spring-collab-014.bin",
+        "size": 11609177,
+        "sha256": "d10ab915881e4463c1ff28ddeef44fe988f8ed870d014b5276f99e6e09d18f7c"
+      }
+    ],
+    "bytes": 598811737,
+    "files": 77
+  },
+  "maxHelpingHandPatch": {
+    "id": "maxhelpinghand-1.38.0-everest-4607-guard-legacy-detours-v4",
+    "chunks": [
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-spring-collab-2020/main/game-assets/spring-collab-mhh-everest-1380-v4-000.bin",
+        "size": 604586,
+        "sha256": "815deff825b136d93fb1c0ba340418f4ce9b253acb7706131ccc486b16d0d5a3"
+      }
+    ],
+    "bytes": 604586,
+    "files": 1
+  },
+  "isaGrabBagPatch": {
+    "id": "isagrabbag-1.7.3-remove-missing-optional-bingoui-v1",
+    "chunks": [
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-spring-collab-2020/main/game-assets/spring-collab-isagrabbag-v1-000.bin",
+        "size": 122101,
+        "sha256": "de8c4a2d909e782db3087e4919e219d284ab7940fd130865f75f784c5f698c9f"
+      }
+    ],
+    "bytes": 122101,
+    "files": 1
+  },
+  "trackerStartupPatch": {
+    "id": "spring-collab-tracker-wrap-v6",
+    "chunks": [
+      {
+        "url": "https://raw.githubusercontent.com/a-faus/celeste-spring-collab-2020/main/game-assets/spring-collab-tracker-wrap-v6-000.bin",
+        "size": 2372633,
+        "sha256": "f14b20c42b9d60f28b096014ef90616cb0ab12cc01d14f352faac4a4a4cd5c37"
+      }
+    ],
+    "bytes": 2372633,
+    "files": 1
+  }
+}
