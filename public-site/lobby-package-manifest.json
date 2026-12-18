@@ -41,7 +41,15 @@
           "sha256": "d3e0d48c7014efcff8226e67b9fa8c7bdebdf1ad1de62a35edf6980dcaeceee0"
         }
       ],
-      "mapCount": 19
+      "mapCount": 19,
+      "gymLauncher": {
+        "id": "spring-collab-gym-autostart-beginner-v1",
+        "file": "MapAutoStart.zip",
+        "label": "Beginner Gym direct start module",
+        "url": "gym-mods/MapAutoStart-beginner.zip",
+        "bytes": 4005,
+        "sha256": "6538715217fb64de201ccfe7b5fd3a6b86e7ecff7ca01d28fd405479b0364ea8"
+      }
     },
     "intermediate": {
       "id": "spring-collab-lobby-intermediate-v1",
@@ -57,7 +65,15 @@
           "sha256": "476e77c153cf5e42527189ae259b9a1758cf6d13218dabd21afa497807bdfbc9"
         }
       ],
-      "mapCount": 23
+      "mapCount": 23,
+      "gymLauncher": {
+        "id": "spring-collab-gym-autostart-intermediate-v1",
+        "file": "MapAutoStart.zip",
+        "label": "Intermediate Gym direct start module",
+        "url": "gym-mods/MapAutoStart-intermediate.zip",
+        "bytes": 4008,
+        "sha256": "325cf507d722d17cd69566baeab62e3c4f2b5213a9671ae785d2154d8f42882c"
+      }
     },
     "advanced": {
       "id": "spring-collab-lobby-advanced-v1",
@@ -73,7 +89,15 @@
           "sha256": "3f8155e9a95b8bd3209c8e9808f45d2d5b3788d13560ec20aa841c1c66ae709b"
         }
       ],
-      "mapCount": 21
+      "mapCount": 21,
+      "gymLauncher": {
+        "id": "spring-collab-gym-autostart-advanced-v1",
+        "file": "MapAutoStart.zip",
+        "label": "Advanced Gym direct start module",
+        "url": "gym-mods/MapAutoStart-advanced.zip",
+        "bytes": 4000,
+        "sha256": "5a73d0d53fc2b5333b174735bdb465cb071f7656117e464389cdfa94b2525e9f"
+      }
     },
     "expert": {
       "id": "spring-collab-lobby-expert-v1",
@@ -89,7 +113,15 @@
           "sha256": "a3928dcde5cee477b220a7358808c34690c56461663274bfbd562d6fcd14f0f9"
         }
       ],
-      "mapCount": 16
+      "mapCount": 16,
+      "gymLauncher": {
+        "id": "spring-collab-gym-autostart-expert-v1",
+        "file": "MapAutoStart.zip",
+        "label": "Expert Gym direct start module",
+        "url": "gym-mods/MapAutoStart-expert.zip",
+        "bytes": 3998,
+        "sha256": "4051a691d8c689509e1ca01d21b39baa26239315344e7ca78962134e49c5bdd9"
+      }
     },
     "grandmaster": {
       "id": "spring-collab-lobby-grandmaster-v1",
@@ -105,7 +137,15 @@
           "sha256": "61f91ee6c13ee597ec37ab414f351239a7a9050f0446c6b25c14cc86e896f150"
         }
       ],
-      "mapCount": 15
+      "mapCount": 15,
+      "gymLauncher": {
+        "id": "spring-collab-gym-autostart-grandmaster-v1",
+        "file": "MapAutoStart.zip",
+        "label": "Grandmaster Gym direct start module",
+        "url": "gym-mods/MapAutoStart-grandmaster.zip",
+        "bytes": 4003,
+        "sha256": "22e57d554448a407303206e51e63bb8dd1303479acd7b40d2bb164983cccb8c8"
+      }
     }
   }
 }

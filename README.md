@@ -1,12 +1,12 @@
 # Celeste + Spring Collab 2020: Low Spec Lobbies
 
-A separate, low-resolution browser launcher for the five Spring Collab 2020 difficulty lobbies. The existing Spring Collab website is not modified.
+A separate, low-resolution browser launcher for the five Spring Collab 2020 difficulty gyms. Each tier starts directly in its gym, with that tier’s lobby maps and tutorials installed.
 
 Play it at: https://a-faus.github.io/celeste-spring-collab-2020-low-spec/
 
 ## Choose a lobby
 
-The launcher has five direct options: Beginner, Intermediate, Advanced, Expert, and Grandmaster. Each option includes that tier's lobby map, every map in that tier, and its matching gym. The selected difficulty content is packaged as its own Everest mod. Shared Spring Collab code and artwork are installed once; each launch exposes only its chosen tier mod.
+The launcher has five direct options: Beginner, Intermediate, Advanced, Expert, and Grandmaster. Each option includes that tier's lobby map, every map in that tier, and its matching gym. The selected difficulty content is packaged as its own Everest mod. A small map-start module sends the selected launcher directly into the matching gym. Shared Spring Collab code and artwork are installed once; each launch exposes only its chosen tier mod and gym-start module.
 
 The source art and map assets are unchanged. This copy sets Celeste's browser render scale to 540p to reduce graphics work on slower devices. That makes the picture less sharp than the standard-resolution site. Its low-spec video settings are kept separate from the other launchers.
 

@@ -58,6 +58,38 @@ async function installPackage(storage, mods, pkg, update, progressBefore, progre
   await writeText(storage, `.PublicModPackage-${pkg.id}`, pkg.id);
 }
 
+async function installGymLauncher(storage, mods, pkg, update) {
+  if (!pkg?.id || !pkg.url || !pkg.file || !Number.isSafeInteger(pkg.bytes) || !/^[a-f0-9]{64}$/i.test(pkg.sha256 || '')) {
+    throw new Error('The selected Spring Collab gym start module is missing from its manifest.');
+  }
+  try {
+    const marker = await storage.getFileHandle('.PublicSpringGymAutoStart').then(handle => handle.getFile()).then(file => file.text());
+    const current = await mods.getFileHandle(pkg.file).then(handle => handle.getFile());
+    if (marker === pkg.id && current.size === pkg.bytes) {
+      update(`${pkg.label}: already installed`, 100);
+      return;
+    }
+  } catch (error) {
+    if (error.name !== 'NotFoundError') throw error;
+  }
+
+  update(`${pkg.label}: downloading…`, 96);
+  const response = await fetch(new URL(pkg.url, import.meta.url), {cache:'no-cache'});
+  if (!response.ok) throw new Error(`${pkg.label} download failed (${response.status}).`);
+  const bytes = new Uint8Array(await response.arrayBuffer());
+  const digest = await crypto.subtle.digest('SHA-256', bytes);
+  const hash = [...new Uint8Array(digest)].map(byte => byte.toString(16).padStart(2,'0')).join('');
+  if (bytes.byteLength !== pkg.bytes || hash !== pkg.sha256.toLowerCase()) {
+    throw new Error(`${pkg.label} failed its size or SHA-256 integrity check.`);
+  }
+  const file = await mods.getFileHandle(pkg.file, {create:true});
+  const writer = await file.createWritable();
+  try { await writer.write(bytes); await writer.close(); }
+  catch (error) { await writer.abort().catch(() => {}); throw error; }
+  await writeText(storage, '.PublicSpringGymAutoStart', pkg.id);
+  update(`${pkg.label}: ready`, 100);
+}
+
 export async function installLobbyPackages(lobby, mods, status, progress) {
   const response = await fetch(MANIFEST_URL, {cache:'no-cache'});
   if (!response.ok) throw new Error('Could not load the Spring Collab lobby mod manifest.');
@@ -72,5 +104,8 @@ export async function installLobbyPackages(lobby, mods, status, progress) {
   };
   await installPackage(storage, mods, manifest.core, update, 0, manifest.core.bytes);
   await installPackage(storage, mods, selected, update, manifest.core.bytes, selected.bytes);
+  if (new URLSearchParams(location.search).get('gym') === '1') {
+    await installGymLauncher(storage, mods, selected.gymLauncher, update);
+  }
   return selected;
 }

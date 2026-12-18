@@ -9,6 +9,7 @@ const LOBBIES = {
 export const mode = 'spring-collab';
 export const lobby = Object.hasOwn(LOBBIES, new URLSearchParams(location.search).get('lobby'))
   ? new URLSearchParams(location.search).get('lobby') : 'beginner';
+export const startsInGym = new URLSearchParams(location.search).get('gym') === '1';
 export const namespace = `public-celeste-${mode}-v1`;
 const scale = Math.max(1, Math.min(4, Math.trunc(Number(new URLSearchParams(location.search).get('scale')) || 3)));
 const status = document.querySelector('#status');
@@ -143,7 +144,9 @@ async function start() {
   const response = await fetch('./package-manifest.json?spring-collab-lobbies-low-spec-v1');
   if (!response.ok) throw new Error('Could not download the game manifest.');
   const manifest = await response.json();
-  title.textContent = `Preparing Celeste + ${LOBBIES[lobby]} Lobby`;
+  title.textContent = startsInGym
+    ? `Preparing the Spring Collab ${LOBBIES[lobby]} Gym`
+    : `Preparing Celeste + ${LOBBIES[lobby]} Lobby`;
   await navigator.storage.persist?.().catch(() => false);
   await install(root, manifest.base, 'Celeste', 0.8, 0);
   await install(root, manifest.springCollab, 'Spring Collab 2020 required runtime and helpers', 0.2, 80);
@@ -158,7 +161,9 @@ async function start() {
   const chosen = await installLobbyPackages(lobby, mods, status, progress);
   await writeText(root, '.PublicGameReady', 'clean-v1');
   progress.value = 100;
-  status.textContent = `Starting the ${LOBBIES[lobby]} Lobby at ${scale * 180}p…`;
+  status.textContent = startsInGym
+    ? `Starting the ${LOBBIES[lobby]} Gym at ${scale * 180}p…`
+    : `Starting the ${LOBBIES[lobby]} Lobby at ${scale * 180}p…`;
   await import('./assets/index-9lMdcnsS.js?spring-collab-lobbies-low-spec-v1');
   document.querySelector('#startup').remove();
   document.querySelector('link[href="./public.css"]')?.remove();
